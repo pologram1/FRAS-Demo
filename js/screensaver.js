@@ -1,6 +1,6 @@
 // Play the two demo clips in order after 60 seconds without interaction.
 (() => {
-  const clips = ['assets/videos/screensaver-1.mp4', 'assets/videos/screensaver-2.mp4'];
+  const clips = ['assets/videos/FrasVideo1.mp4', 'assets/videos/FrasVideo2.mp4'];
   const overlay = document.createElement('div');
   overlay.style.cssText = 'position:fixed;inset:0;z-index:9999;background:#000;display:none;align-items:center;justify-content:center;cursor:pointer';
   const video = document.createElement('video');
