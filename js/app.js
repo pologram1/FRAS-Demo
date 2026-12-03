@@ -20,7 +20,7 @@ let selectedEnrollment = 0;
 const enrollmentState = {};
 function demoPortrait(i) {
   i = Number(i);
-  return '<div role="img" aria-label="AI-generated fictional student '+names[i]+'" style="width:140px;height:140px;max-width:100%;background-image:url(assets/images/student-portraits.png);background-size:400% 200%;background-position:'+((i%4)*100/3)+'% '+(Math.floor(i/4)*100)+'%;border-radius:6px"></div>';
+  return '<div role="img" aria-label="AI-generated fictional student '+names[i]+'" style="width:140px;height:140px;max-width:100%;background-image:url(assets/images/frasimg.png);background-size:400% 200%;background-position:'+((i%4)*100/3)+'% '+(Math.floor(i/4)*100)+'%;border-radius:6px"></div>';
 }
 function selectEnrollment(i) {
   enrollmentState[selectedEnrollment] = {photos, consent};
