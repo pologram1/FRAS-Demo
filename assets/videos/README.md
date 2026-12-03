@@ -1,2 +1,3 @@
 # Screensaver media
-Upload screensaver-1.mp4 and screensaver-2.mp4 here. The screensaver plays both muted in order after 60 seconds of inactivity. Any interaction dismisses it.
+
+Playback order: `FrasVideo1.mp4`, then `FrasVideo2.mp4`, repeating continuously. The screensaver starts after 60 seconds of inactivity, plays muted, and dismisses on interaction.
