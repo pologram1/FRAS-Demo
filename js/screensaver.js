@@ -1,4 +1,4 @@
-// Play the two demo clips in order after 60 seconds without interaction.
+// Play the two demo clips in order after 15 seconds without interaction.
 (() => {
   const clips = ['assets/videos/FrasVideo1.mp4', 'assets/videos/FrasVideo2.mp4'];
   const overlay = document.createElement('div');
@@ -21,7 +21,7 @@
       video.pause();
       overlay.style.display = 'none';
     }
-    timer = setTimeout(start, 60000);
+    timer = setTimeout(start, 15000);
   }
   async function play() {
     video.src = clips[index];
